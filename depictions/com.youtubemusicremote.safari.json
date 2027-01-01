@@ -87,13 +87,11 @@
         {
           "class": "DepictionSubheaderView",
           "title": "v1.3.0",
-          "useBoldText": true,
-          "useBottomMargin": false
+          "useBoldText": true
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- **??ng b? ng?n ng? Ti?ng Vi?t / English to?n h? th?ng**: Th?m m?c ch?n ng?n ng? ngay trong C?i ??t iPhone (`YTMRemoteSafariPrefs`), t? ??ng ??ng b? t?c th? v?i `/player` v? m?i `/remote` qua `/api/language` v? Socket.IO.\n- **Thi?t k? l?i trang Remote (`/remote`)**: G?n g?ng h?n, kh?a truy c?p khi ch?a ??ng nh?p Admin, hi?n nh?n Admin + n?t ??ng xu?t, th?m ? d?n link YouTube / YouTube Music ?? ph?t ngay ho?c th?m h?ng ??i, b? th?ng tin thi?t b? & c?i ??t PC.\n- **Ch? ?? ch? ph?t ?m thanh tr?n Player (`/player`)**: ?n khung video th?nh audio engine `1?1`, hi?n th? th? Now Playing g?n ??p, thu g?n danh s?ch ch? Up Next v? b? ho?n to?n m?c ph? duy?t.\n- **Tinh ch?nh giao di?n**: Hi?n th? ??y ?? t?n **YouTube Music Remote** v? c?m n?t ?i?u khi?n Previous / Play-Pause / Next d?ng SVG c?n ??i chu?n YouTube Music.",
-          "useSpacing": true
+          "markdown": "- **Đồng bộ ngôn ngữ Tiếng Việt / English toàn hệ thống**: Thêm mục chọn ngôn ngữ ngay trong Cài đặt iPhone (`YTMRemoteSafariPrefs`), tự động đồng bộ tức thì với `/player` và mọi `/remote` qua `/api/language` và Socket.IO.\n- **Thiết kế lại trang Remote (`/remote`)**: Gọn gàng hơn, khóa truy cập khi chưa đăng nhập Admin, hiện nhãn Admin + nút Đăng xuất, thêm ô dán link YouTube / YouTube Music để phát ngay hoặc thêm hàng đợi, bỏ thông tin thiết bị và cài đặt PC.\n- **Chế độ chỉ phát âm thanh trên Player (`/player`)**: Ẩn khung video thành audio engine `1×1`, hiển thị thẻ Now Playing gọn đẹp, thu gọn danh sách chờ Up Next 1 dòng và bỏ hoàn toàn mục phê duyệt.\n- **Tinh chỉnh giao diện**: Hiển thị đầy đủ tên **YouTube Music Remote** và cụm nút điều khiển Previous / Play-Pause / Next dạng SVG cân đối chuẩn YouTube Music."
         },
         {
           "class": "DepictionSeparatorView"
