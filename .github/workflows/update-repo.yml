@@ -1,0 +1,58 @@
+﻿name: Update Sileo Rootless APT Repo
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'debs/**'
+      - 'depictions/**'
+      - 'icons/**'
+      - '.github/workflows/update-repo.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-repo:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Generate Packages & Release
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq dpkg-dev bzip2 gzip
+          dpkg-scanpackages -m ./debs > Packages
+          gzip -9c Packages > Packages.gz
+          bzip2 -9c Packages > Packages.bz2
+
+          cat > Release <<EOF
+          Origin: dapo990 Repo
+          Label: dapo990
+          Suite: stable
+          Version: 1.0
+          Codename: ios
+          Architectures: iphoneos-arm64
+          Components: main
+          Description: Official iOS 15+ Rootless Sileo Repo by dapo990
+          MD5Sum:
+          EOF
+          for f in Packages Packages.gz Packages.bz2; do
+            printf " %s %16d %s\n" "$(md5sum "$f" | awk '{print $1}')" "$(stat -c%s "$f")" "$f" >> Release
+          done
+          echo "SHA256:" >> Release
+          for f in Packages Packages.gz Packages.bz2; do
+            printf " %s %16d %s\n" "$(sha256sum "$f" | awk '{print $1}')" "$(stat -c%s "$f")" "$f" >> Release
+          done
+
+      - name: Commit updated APT metadata
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add Packages Packages.gz Packages.bz2 Release
+          if ! git diff --cached --quiet; then
+            git commit -m "Update APT Packages & Release [skip ci]"
+            git push origin main
+          fi
