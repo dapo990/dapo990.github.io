@@ -86,6 +86,18 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
+          "title": "v1.3.1",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **Gộp Admin đăng nhập & Admin QR thành 1 Admin duy nhất**: Đăng nhập mật khẩu và quét mã QR dùng chung 1 bản ghi `Admin` (hỗ trợ đa token/IP LAN & Tailscale), tự động gộp các bản ghi trùng lặp và hiển thị gọn `Admin` trên `/player`.\n- **Sửa lỗi tràn ngang & thu gọn Up Next trên `/player`**: Khóa chiều rộng CSS Grid (`minmax(0, 1fr)`) chống vỡ/thu nhỏ layout trên Safari iPhone khi tên bài hát dài; chuyển danh sách Up Next thành 1 dòng siêu gọn (`26px`/bài, khung cuộn `156px`).\n- **Căn chỉnh chuẩn toàn bộ nút trên `/remote` & `/player`**: Căn tâm quang học icon Play/Pause/Prev/Next SVG, đồng bộ chiều cao thanh Topbar (`28px`), cụm nút dán link (`40px`), tìm kiếm (`42px`) và thao tác bài hát (`34×34px`)."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
           "title": "v1.3.0",
           "useBoldText": true
         },
