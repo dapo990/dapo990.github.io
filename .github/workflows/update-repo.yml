@@ -43,8 +43,8 @@ jobs:
               icon_path = f"icons/{pkg}.png"
               filtered = [
                   ln for ln in lines
-                  if not (os.path.isfile(dep_path) and ln.startswith("SileoDepiction:"))
-                  and not (os.path.isfile(icon_path) and ln.startswith("Icon:"))
+                  if not (os.path.isfile(dep_path) and ln.lower().startswith("sileodepiction:"))
+                  and not (os.path.isfile(icon_path) and ln.lower().startswith("icon:"))
               ]
               if os.path.isfile(icon_path):
                   filtered.append(f"Icon: https://dapo990.github.io/{icon_path}")
