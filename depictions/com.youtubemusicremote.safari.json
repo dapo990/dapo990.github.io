@@ -26,7 +26,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản mới nhất",
-          "text": "1.3.2"
+          "text": "1.3.3"
         },
         {
           "class": "DepictionTableTextView",
@@ -84,6 +84,16 @@
       "class": "DepictionStackView",
       "tabname": "Nhật ký",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.3.3",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **Ràng buộc đăng nhập Remote theo trạng thái Player**: Khi /player chưa mở, /remote hiển thị trạng thái **Chưa kết nối / Offline**, khóa form đăng nhập và chặn hoàn toàn đăng nhập bằng tài khoản Admin, quét mã QR và tự động đăng nhập.\n- **Tự động mở khóa khi Player hoạt động**: Ngay khi /player mở, /remote tự chuyển sang **Đã kết nối / Online** và cho phép đăng nhập bình thường (bổ sung endpoint /api/status và quản lý nhiều tab /player)."
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "v1.3.2",
