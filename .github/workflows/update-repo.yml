@@ -23,8 +23,39 @@ jobs:
       - name: Generate Packages & Release
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq dpkg-dev bzip2 gzip
-          dpkg-scanpackages -m ./debs > Packages
+          sudo apt-get install -y -qq dpkg-dev bzip2 gzip python3
+          dpkg-scanpackages -m ./debs > Packages.raw
+
+          python3 - <<'PY'
+          import os
+
+          raw = open("Packages.raw", "r", encoding="utf-8").read().strip()
+          stanzas = [s for s in raw.split("\n\n") if s.strip()]
+          out = []
+          for stanza in stanzas:
+              lines = stanza.splitlines()
+              pkg = ""
+              for ln in lines:
+                  if ln.startswith("Package:"):
+                      pkg = ln.split(":", 1)[1].strip()
+                      break
+              dep_path = f"depictions/{pkg}.json"
+              icon_path = f"icons/{pkg}.png"
+              filtered = [
+                  ln for ln in lines
+                  if not (os.path.isfile(dep_path) and ln.startswith("SileoDepiction:"))
+                  and not (os.path.isfile(icon_path) and ln.startswith("Icon:"))
+              ]
+              if os.path.isfile(icon_path):
+                  filtered.append(f"Icon: https://dapo990.github.io/{icon_path}")
+              if os.path.isfile(dep_path):
+                  filtered.append(f"SileoDepiction: https://dapo990.github.io/{dep_path}")
+              out.append("\n".join(filtered))
+
+          open("Packages", "w", encoding="utf-8").write("\n\n".join(out) + "\n\n")
+          PY
+          rm -f Packages.raw
+
           gzip -9c Packages > Packages.gz
           bzip2 -9c Packages > Packages.bz2
 

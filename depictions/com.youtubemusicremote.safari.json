@@ -1,6 +1,7 @@
 ﻿{
   "minVersion": "0.1",
   "tintColor": "#FF2D55",
+  "headerImage": "https://dapo990.github.io/CydiaIcon.png",
   "class": "DepictionTabView",
   "tabs": [
     {
@@ -9,21 +10,148 @@
       "views": [
         {
           "class": "DepictionHeaderView",
-          "title": "YTMRemoteSafari"
+          "title": "Giới thiệu & Công dụng"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Tweak Safari rootless cho iOS 15+ (Dopamine):\n\n- Tự phát nhạc (Autoplay) không cần bấm Play lần đầu.\n- Phát nhạc nền khi tắt màn hình trong Safari.\n- Tiện ích `ytm-volume` daemon đồng bộ âm lượng hệ thống 2 chiều (~8ms).\n- Bảng điều khiển bật/tắt Server và hiển thị phiên bản ngay trong Cài đặt iPhone."
+          "markdown": "**YTMRemoteSafari** là tweak hỗ trợ hệ thống **YouTube Music Remote** chạy trực tiếp trên iPhone jailbreak (Rootless), biến iPhone thành máy phát nhạc YouTube điều khiển từ xa:\n\n- **Tự phát nhạc (Autoplay)**: Bỏ giới hạn bắt buộc chạm màn hình để phát âm thanh lần đầu trên Safari.\n- **Phát nhạc nền 4 lớp**: Giữ nhạc tiếp tục chạy khi khóa màn hình hoặc chuyển ứng dụng (chặn `visibilitychange`/`pagehide`/`freeze` trong YouTube IFrame, chặn tạm dừng media của `WKWebView`, ép `AVAudioSessionCategoryPlayback` + background task).\n- **Đồng bộ âm lượng hệ thống 2 chiều (~8ms)**: Kéo thanh âm lượng từ Remote chỉnh thẳng âm lượng Media iPhone và bấm phím cứng trên iPhone đồng bộ ngược lại giao diện Remote.\n- **Bảng điều khiển trong Cài đặt**: Bật/tắt tweak, chỉnh cổng Server, Bật/Tắt/Kiểm tra Server, mở nhanh trang Player, khởi động lại Safari và xem phiên bản ngay trong **Cài đặt → YouTube Music Remote**."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "iOS hỗ trợ & Thông tin gói"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Phiên bản mới nhất",
+          "text": "1.2.3"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "iOS hỗ trợ",
+          "text": "iOS 15.0 – 16.x (Rootless)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Jailbreak tương thích",
+          "text": "Dopamine / Palera1n Rootless"
         },
         {
           "class": "DepictionTableTextView",
           "title": "Kiến trúc",
-          "text": "Rootless (iphoneos-arm64)"
+          "text": "iphoneos-arm64 (Rootless)"
         },
         {
           "class": "DepictionTableTextView",
           "title": "Tác giả",
           "text": "dapo990"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Thư viện cài kèm & Phụ thuộc"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**Thư viện phụ thuộc (tự cài qua Sileo):**\n- `mobilesubstrate (>= 0.9.5000)` (ElleKit trên Dopamine)\n- `preferenceloader` (hiển thị mục tweak trong Cài đặt iPhone)\n\n**Thành phần tích hợp sẵn trong gói:**\n- `YTMRemoteSafari.dylib` — Tweak hook Safari (`WKWebView`, `AVAudioSession`, `UIApplication`)\n- `/var/jb/usr/bin/ytm-volume` — Tiện ích CLI & Daemon (`AVSystemController`) đọc/đặt âm lượng Media 0–100%\n- `/var/jb/usr/bin/ytmremote-ctl` — Helper setuid-root quản lý dịch vụ nền\n- `YTMRemoteSafariPrefs.bundle` — Giao diện Cài đặt kèm icon Retina\n- `com.youtubemusicremote.server.plist` — LaunchDaemon chạy nền backend `server.py`"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Cách sử dụng"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1. Cài đặt **YTMRemoteSafari** từ Sileo và Respring nếu được yêu cầu.\n2. Mở **Cài đặt → YouTube Music Remote**, bật các tùy chọn **Tự phát nhạc (Autoplay)** và **Phát nhạc nền khi tắt màn hình**.\n3. Kiểm tra **Cổng Server** (mặc định `3006`), nhấn **Bật Server** rồi chọn **Mở trang Player trong Safari** (`http://127.0.0.1:3006/player`).\n4. Trên điện thoại hoặc PC khác (cùng Wi-Fi hoặc Tailscale), quét **mã QR** trên trang Player để vào thẳng quyền Admin, hoặc mở `/remote` và đăng nhập tài khoản Admin.\n5. *Gợi ý*: Nếu iOS đóng băng Safari sau ~30 giây khóa màn hình, cài thêm **Immortalizer** (Havoc) hoặc **BackgrounderAction15** và bật giữ nền cho Safari."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Mã nguồn trên GitHub",
+          "action": "https://github.com/dapo990/ytm-remote-safari-tweak"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Nhật ký",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.2.3",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Sửa đường dẫn `icon.png` trong `YTMRemoteSafariPrefs.plist` giúp hiển thị chuẩn icon Retina (`@1x/@2x/@3x`) trong Cài đặt iPhone.\n- Xuất bản lên Sileo Rootless Repo tổng tại `https://dapo990.github.io/`.\n- Bổ sung trang chi tiết Sileo Native Depiction đầy đủ (giới thiệu, thư viện cài kèm, hướng dẫn và nhật ký phiên bản)."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.2.2",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Thiết kế bộ icon YouTube Music Remote cho Cài đặt iPhone và Sileo.\n- Thêm mục **Thông tin Tweak → Phiên bản** hiển thị tự động trong Cài đặt."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.2.1",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Bổ sung chế độ `ytm-volume daemon` (giao tiếp pipe stdin/stdout ~8.2ms/lần chỉnh) thay vì khởi tạo tiến trình mỗi lần kéo thanh âm lượng, giúp đồng bộ âm lượng siêu mượt."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.2.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Thêm tiện ích CLI rootless `/var/jb/usr/bin/ytm-volume` gọi `AVSystemController` đọc và đặt âm lượng Media hệ thống iOS (`0–100%`) đồng bộ 2 chiều với `server.py`."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.1.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Nâng cấp phát nền Safari iOS 15 lên 4 lớp: giả lập `document.hidden = false` & chặn `visibilitychange`/`pagehide`/`freeze` trong YouTube IFrame, chặn `pauseAllMediaPlayback`/`setAllMediaPlaybackSuspended`, ép `AVAudioSessionCategoryPlayback` + background task.\n- Đóng gói sẵn `YTMRemoteSafariPrefs.plist` cho PreferenceLoader."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.0.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Phát hành bản đầu tiên cho iOS 15+ Rootless (Dopamine): mở khóa Autoplay Safari, phát nền cơ bản, helper `ytmremote-ctl`, LaunchDaemon và bảng điều khiển trong Cài đặt."
         }
       ]
     }
