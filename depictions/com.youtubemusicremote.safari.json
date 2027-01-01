@@ -26,7 +26,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản mới nhất",
-          "text": "1.3.3"
+          "text": "1.3.4"
         },
         {
           "class": "DepictionTableTextView",
@@ -84,6 +84,16 @@
       "class": "DepictionStackView",
       "tabname": "Nhật ký",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.3.4",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **Sửa dứt điểm lỗi nhảy chữ & nháy bố cục khi đổi ngôn ngữ trên `/player` (và `/remote`)**: Gỡ `data-i18n` khỏi các vùng dữ liệu động (tên bài hát, danh sách chờ, thiết bị đang kết nối, trạng thái Online/Offline, ghi chú QR) để không bị ghi đè nháy về chữ mặc định.\n- **Cập nhật ngôn ngữ đồng bộ tức thì không gọi lại mạng**: Cache dữ liệu mạng/thiết bị trên `/player`, bỏ qua sự kiện lặp cùng ngôn ngữ từ server và cố định độ rộng tối thiểu cho nhãn trạng thái `#connection` (`88px`) để nút chuyển VI/EN không bị xê dịch khi bấm."
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "v1.3.3",
