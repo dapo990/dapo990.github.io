@@ -1,4 +1,4 @@
-﻿name: Update Sileo Rootless APT Repo
+name: Update Sileo Rootless APT Repo
 
 on:
   push:
