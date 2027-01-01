@@ -1,14 +1,14 @@
 Package: com.youtubemusicremote.safari
-Version: 1.3.0
+Version: 1.3.1
 Architecture: iphoneos-arm64
 Maintainer: dapo990
 Installed-Size: 760
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/com.youtubemusicremote.safari_1.3.0_iphoneos-arm64.deb
-Size: 41330
-MD5sum: 1f966de5faee820543b1a0c0d66b2514
-SHA1: ffc9493ae8c535ab44b14aef2c66af3d591a3dd3
-SHA256: d0eea48a5bebad40a153afffb25c55a9bb667e0992512fb45553f155964a15e4
+Filename: ./debs/com.youtubemusicremote.safari_1.3.1_iphoneos-arm64.deb
+Size: 41272
+MD5sum: f38516f2398d25c2fc3775dae0fee700
+SHA1: c67bef6374fbb08eca036511246a0e0b70fd0b17
+SHA256: 28b30223a97a5918736bf75b167d30da160f53d2c60db395309dc6d5e3d2e519
 Section: Tweaks
 Description: Safari autoplay, background audio, system volume CLI (ytm-volume), EN/VI synced language & server controls for YouTube Music Remote (iOS 15+ Rootless)
 Author: dapo990
