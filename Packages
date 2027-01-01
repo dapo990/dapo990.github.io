@@ -4,7 +4,7 @@ Architecture: iphoneos-arm64
 Maintainer: dapo990
 Installed-Size: 760
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/com.youtubemusicremote.safari_1.3.1_iphoneos-arm64.deb
+Filename: ./debs/com.youtubemusicremote.safari_1.3.2_iphoneos-arm64.deb
 Size: 41272
 MD5sum: f38516f2398d25c2fc3775dae0fee700
 SHA1: c67bef6374fbb08eca036511246a0e0b70fd0b17
