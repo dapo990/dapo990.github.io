@@ -86,6 +86,20 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
+          "title": "v1.3.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **??ng b? ng?n ng? Ti?ng Vi?t / English to?n h? th?ng**: Th?m m?c ch?n ng?n ng? ngay trong C?i ??t iPhone (`YTMRemoteSafariPrefs`), t? ??ng ??ng b? t?c th? v?i `/player` v? m?i `/remote` qua `/api/language` v? Socket.IO.\n- **Thi?t k? l?i trang Remote (`/remote`)**: G?n g?ng h?n, kh?a truy c?p khi ch?a ??ng nh?p Admin, hi?n nh?n Admin + n?t ??ng xu?t, th?m ? d?n link YouTube / YouTube Music ?? ph?t ngay ho?c th?m h?ng ??i, b? th?ng tin thi?t b? & c?i ??t PC.\n- **Ch? ?? ch? ph?t ?m thanh tr?n Player (`/player`)**: ?n khung video th?nh audio engine `1?1`, hi?n th? th? Now Playing g?n ??p, thu g?n danh s?ch ch? Up Next v? b? ho?n to?n m?c ph? duy?t.\n- **Tinh ch?nh giao di?n**: Hi?n th? ??y ?? t?n **YouTube Music Remote** v? c?m n?t ?i?u khi?n Previous / Play-Pause / Next d?ng SVG c?n ??i chu?n YouTube Music.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
           "title": "v1.2.3",
           "useBoldText": true
         },
