@@ -26,7 +26,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản mới nhất",
-          "text": "1.4.3"
+          "text": "1.4.4"
         },
         {
           "class": "DepictionTableTextView",
@@ -84,6 +84,19 @@
       "class": "DepictionStackView",
       "tabname": "Nhật ký",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.4.4",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **Chặn cử chỉ Đa nhiệm & Dock từ tweak ngoài (GesturesXV / FloatingDockXVI)**: bổ sung hook `SBFluidSwitcherGestureManager`, `SBHomeGestureInteraction`, `SBHomeGesturePanGestureRecognizer` (`touchesBegan:`) và `SBFloatingDockController` để không thể vuốt mở Đa nhiệm hay Dock khi đang khóa.\n- **Chặn thao tác widget Now Playing trên màn hình khóa iOS**: khóa cảm ứng (tua bài, âm lượng, Pause/Next/Prev) trên `MRUNowPlayingView`, `MRUCoverSheetViewController` và `CSMediaControlsViewController` khi đang khóa.\n- **Không tự play khi bật khóa & sửa dứt điểm Pause trên Remote**: bỏ lệnh ép `player:play` trong `_apply_lock_state`, gỡ `ensurePlayingWhileLocked` và nâng cache-buster `?v=1.4.4`."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "v1.4.3",
