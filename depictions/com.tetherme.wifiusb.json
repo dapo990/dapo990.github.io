@@ -1,0 +1,31 @@
+{
+  "minVersion": "0.1",
+  "tintColor": "#0A84FF",
+  "headerImage": "https://dapo990.github.io/CydiaIcon.png",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Chi tiết",
+      "views": [
+        { "class": "DepictionHeaderView", "title": "TetherWiFi" },
+        { "class": "DepictionMarkdownView", "markdown": "Tiện ích cấu hình chia sẻ kết nối Wi-Fi (`en0`) qua cáp USB ngay trong **Cài đặt → TetherWiFi**, kèm trình xem log chẩn đoán trực tiếp." },
+        { "class": "DepictionSeparatorView" },
+        { "class": "DepictionTableTextView", "title": "Phiên bản", "text": "0.1.0" },
+        { "class": "DepictionTableTextView", "title": "iOS hỗ trợ", "text": "iOS 15.0 – 16.x (Rootless)" },
+        { "class": "DepictionTableTextView", "title": "Kiến trúc", "text": "iphoneos-arm64" },
+        { "class": "DepictionTableTextView", "title": "Tác giả", "text": "dapo990" },
+        { "class": "DepictionSeparatorView" },
+        { "class": "DepictionTableButtonView", "title": "Mã nguồn trên GitHub", "action": "https://github.com/dapo990/tetherwifi-rootless" }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Nhật ký",
+      "views": [
+        { "class": "DepictionSubheaderView", "title": "v0.1.0", "useBoldText": true },
+        { "class": "DepictionMarkdownView", "markdown": "- Bản phát hành đầu tiên với bảng điều khiển trong Cài đặt và trình xem log trực tiếp." }
+      ]
+    }
+  ]
+}
