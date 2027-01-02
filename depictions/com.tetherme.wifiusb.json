@@ -26,7 +26,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản mới nhất",
-          "text": "0.5.0"
+          "text": "0.5.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -78,7 +78,7 @@
         {
           "class": "DepictionTableButtonView",
           "title": "Tải Driver Win64 WHQL (.zip) — GitHub",
-          "action": "https://github.com/dapo990/tetherwifi-rootless/releases/download/v0.5.0/AppleUSBEthernet-Win64-WHQL.zip"
+          "action": "https://github.com/dapo990/tetherwifi-rootless/releases/download/v0.5.1/AppleUSBEthernet-Win64-WHQL.zip"
         },
         {
           "class": "DepictionTableButtonView",
@@ -99,6 +99,18 @@
       "class": "DepictionStackView",
       "tabname": "Nhật ký",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v0.5.1",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Tối ưu an toàn đa luồng & chống race condition: đồng bộ đọc/ghi tệp bản quyền qua serial GCD queue và chuyển cờ `gDaemonNeedsReload` sang `_Atomic int`.\n- Giảm tải CPU & ghi bộ nhớ flash: cache khóa công khai `SecKeyRef`, `NSDateFormatter` và hàm IOKit `dlsym`; giãn chu kỳ ghi `high_water_time` lên 300 giây và giảm tần suất kiểm tra khi chưa cắm cáp.\n- Chuyển ghi log sang `dispatch_async` (hết chặn UI Cài đặt/DHCP), thêm nút **Đồng bộ lại hạn bản quyền** trong Cài đặt và loại bỏ lần gọi trùng cấu hình IPv6."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "v0.5.0",
