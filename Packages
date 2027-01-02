@@ -70,6 +70,24 @@ Name: TetherWiFi
 Icon: https://dapo990.github.io/icons/com.tetherme.wifiusb.png
 SileoDepiction: https://dapo990.github.io/depictions/com.tetherme.wifiusb.json
 
+Package: com.tetherme.wifiusb
+Version: 0.5.1
+Architecture: iphoneos-arm64
+Maintainer: dapo990
+Installed-Size: 676
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.tetherme.wifiusb_0.5.1_iphoneos-arm64.deb
+Size: 60636
+MD5sum: e9e77d882ede76c4e2ab955a518aafda
+SHA1: a0cd764703ddcedd2bc1dbb0d3db282f30fce288
+SHA256: b0538f3faf61a6a5a1e00ac2ff41819ab0f1d43e4723e3754e3d4c969b918882
+Section: Tweaks
+Description: Chia sẻ mạng Wi-Fi (en0) hoặc VPN qua cáp USB trên iOS 15+ Rootless (Dopamine)
+Author: dapo990
+Name: TetherWiFi
+Icon: https://dapo990.github.io/icons/com.tetherme.wifiusb.png
+SileoDepiction: https://dapo990.github.io/depictions/com.tetherme.wifiusb.json
+
 Package: com.youtubemusicremote.safari
 Version: 1.3.2
 Architecture: iphoneos-arm64
