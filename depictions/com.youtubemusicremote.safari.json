@@ -26,7 +26,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản mới nhất",
-          "text": "1.5.14"
+          "text": "1.6.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -84,6 +84,19 @@
       "class": "DepictionStackView",
       "tabname": "Nhật ký",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.6.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Tích hợp **stream nhạc trực tiếp từ Google Drive** trên cả `server.py` và `server.js` (hỗ trợ proxy HTTP Range `206 Partial Content` và tự chuẩn hóa MIME `audio/wav`, `audio/mpeg`, `audio/flac`, `audio/mp4` cho iOS Safari).\n- Thêm tab **Google Drive** ngay trên `/remote`: kết nối 1 lần bằng cấu hình `rclone.conf`, chọn thư mục nhạc gốc, duyệt/tìm kiếm album, thêm từng bài hoặc phát cả album vào hàng đợi chung với YouTube.\n- Nâng cấp `/player` hỗ trợ phát song song YouTube IFrame & HTML5 `<audio>` kèm ảnh bìa album tự nhận diện từ thư mục Drive (`?v=1.6.0`)."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "v1.5.14",
