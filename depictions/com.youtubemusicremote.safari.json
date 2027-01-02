@@ -26,7 +26,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản mới nhất",
-          "text": "1.4.0"
+          "text": "1.4.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -84,6 +84,19 @@
       "class": "DepictionStackView",
       "tabname": "Nhật ký",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.4.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **Khóa cứng tuyệt đối trên iPhone Player**: đồng bộ trạng thái khóa tức thì qua kernel IPC (`notify_set_state`/`notify_get_state`), không phụ thuộc cache `cfprefsd` và giữ nguyên trạng thái khóa ngay cả khi mở lại Safari.\n- **Chặn toàn bộ thao tác & tắt tab trong Safari**: phủ lớp `UIWindow` chắn cảm ứng toàn màn hình (`UIWindowLevelAlert + 500`) kết hợp chặn `sendEvent:` ở cả `UIApplication` và `UIWindow` (không thể chạm thanh địa chỉ, thanh tab, nút đóng tab hay vuốt quay lại).\n- **Chặn thoát Safari ở mức SpringBoard**: chặn nút Home vật lý (`SBHomeHardwareButton` + `SBHomeHardwareButtonActions`), cử chỉ vuốt Home, vuốt đóng Safari trong App Switcher và chặn kéo Trung tâm điều khiển khi Safari đang khóa."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "v1.4.0",
