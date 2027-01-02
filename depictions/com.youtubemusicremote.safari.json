@@ -26,7 +26,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản mới nhất",
-          "text": "1.5.9"
+          "text": "1.5.10"
         },
         {
           "class": "DepictionTableTextView",
@@ -84,6 +84,19 @@
       "class": "DepictionStackView",
       "tabname": "Nhật ký",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.5.10",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Giải mã đầy đủ ký tự HTML entities (&quot;, &#39;, &amp;...) ở tiêu đề và tên kênh bài hát trên cả backend (server.py / server.js, bao gồm hàng đợi & bộ nhớ tìm kiếm cũ) lẫn giao diện /player và /remote.\n- Sửa triệt để lỗi cắt viền bo tròn đáy khung Tiếp theo trên màn hình khóa Safari iPhone khi chọn 7–10 bài bằng cách tính đúng khoảng bù thanh Safari (safeMaxY = screenH - 220) và tối ưu đệm trên."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "v1.5.9",
