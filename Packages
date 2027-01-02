@@ -1,14 +1,14 @@
 Package: com.tetherme.wifiusb
-Version: 0.4.1
+Version: 0.4.2
 Architecture: iphoneos-arm64
 Maintainer: dapo990
 Installed-Size: 572
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/com.tetherme.wifiusb_0.4.1_iphoneos-arm64.deb
-Size: 36960
-MD5sum: 99f715467239cebf24d89f43d022469d
-SHA1: dcbedcc0ea96f48dc6bd59120594776d324b4815
-SHA256: 735b0c6c3cfe46ed03cb46c9e2ea9d5a15499bcd0c0aff0027b8f751b7f74138
+Filename: ./debs/com.tetherme.wifiusb_0.4.2_iphoneos-arm64.deb
+Size: 38406
+MD5sum: c881e860b3bbcb8b6ce81e844a5590f9
+SHA1: f62865ee3fdee5e4c561a1a8c6de674658d2b1cd
+SHA256: 23d07b5829fefe4964a44385b1bfde56aebde619c4d9705ffc4aae91b6f95f7f
 Section: Tweaks
 Description: Chia sẻ mạng Wi-Fi (en0) hoặc VPN qua cáp USB trên iOS 15+ Rootless (Dopamine)
 Author: dapo990
