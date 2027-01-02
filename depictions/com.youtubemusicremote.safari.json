@@ -26,7 +26,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản mới nhất",
-          "text": "1.5.13"
+          "text": "1.5.14"
         },
         {
           "class": "DepictionTableTextView",
@@ -92,7 +92,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- Cho ph?p **nh?n gi? (~260ms) v? k?o th? ch?n** ?? s?p x?p l?i th? t? b?i h?t trong **Danh s?ch ch? (Ti?p theo)** tr?n `/remote` (h? tr? c? c?m ?ng iOS Safari l?n chu?t m?y t?nh, t? h?y gi? khi cu?n trang b?nh th??ng ?? kh?ng v??ng thao t?c cu?n).\n- ??ng b? th? t? h?ng ch? t?c th? v?i `/player` (k? c? khung Ti?p theo khi kh?a) m? kh?ng l?m gi?n ?o?n b?i ?ang ph?t, ??ng th?i l?u b?n v?ng v?o `data/playlist.json` tr?n c? `server.py` v? `server.js`.",
+          "markdown": "- Cho phép **nhấn giữ (~260ms) và kéo thả chèn** để sắp xếp lại thứ tự bài hát trong **Danh sách chờ (Tiếp theo)** trên `/remote` (hỗ trợ cả cảm ứng iOS Safari lẫn chuột máy tính, tự hủy giữ khi cuộn trang bình thường để không vướng thao tác cuộn).\n- Đồng bộ thứ tự hàng chờ tức thì với `/player` (kể cả khung Tiếp theo khi khóa) mà không làm gián đoạn bài đang phát, đồng thời lưu bền vững vào `data/playlist.json` trên cả `server.py` và `server.js`.",
           "useSpacing": true
         },
         {
