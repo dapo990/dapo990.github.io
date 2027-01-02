@@ -8,26 +8,166 @@
       "class": "DepictionStackView",
       "tabname": "Chi tiết",
       "views": [
-        { "class": "DepictionHeaderView", "title": "TetherWiFi" },
-        { "class": "DepictionMarkdownView", "markdown": "Tiện ích chia sẻ kết nối Wi-Fi (`en0`) qua cáp USB ngay trong **Cài đặt → TetherWiFi**, tích hợp chuyển cấu hình USB Ethernet, cấp DHCP (`172.20.10.2`) và NAT trực tiếp cho máy không lắp SIM." },
-        { "class": "DepictionSeparatorView" },
-        { "class": "DepictionTableTextView", "title": "Phiên bản", "text": "0.3.0" },
-        { "class": "DepictionTableTextView", "title": "iOS hỗ trợ", "text": "iOS 15.0 – 16.x (Rootless)" },
-        { "class": "DepictionTableTextView", "title": "Kiến trúc", "text": "iphoneos-arm64" },
-        { "class": "DepictionTableTextView", "title": "Tác giả", "text": "dapo990" },
-        { "class": "DepictionSeparatorView" },
-        { "class": "DepictionTableButtonView", "title": "Mã nguồn trên GitHub", "action": "https://github.com/dapo990/tetherwifi-rootless" }
+        {
+          "class": "DepictionHeaderView",
+          "title": "Giới thiệu & Công dụng"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**TetherWiFi** biến iPhone jailbreak (Rootless) thành **bộ thu phát Wi-Fi qua cáp USB** cho máy tính Windows / macOS — hoạt động ổn định ngay cả khi **không lắp SIM**:\n\n- **Chia sẻ mạng Wi-Fi qua USB (`en0 → en1`)**: Tự động chuyển cấu hình USB Ethernet (`Configuration 4 / MI_02`) và bật card mạng USB mà không cần mở điểm phát sóng di động.\n- **Dual-Stack IPv4 + IPv6 hoàn chỉnh**: Cấp phát DHCP IPv4 (`172.20.10.2/28`, NAT44) song song với IPv6 Global Unicast `/64` dẫn xuất từ Wi-Fi gốc (SLAAC RA, RDNSS Cloudflare/Google, PF NAT66), giúp Windows báo **Internet** cho cả IPv4 và IPv6.\n- **Tốc độ thực tế cao (~198 Mbps)**: Khai thác tối đa băng thông USB 2.0 Lightning (nhãn `100 Mbps` hiển thị trên Windows là hằng số của driver Apple WHQL, không giới hạn tốc độ thật).\n- **Tự động phục hồi kết nối**: Tự tạo xung `LinkStatus 0 → 1` và daemon kiểm tra/khôi phục mỗi 4 giây sau khi rút cắm cáp hoặc khởi động lại bus USB.\n- **Bảng điều khiển trực quan**: Bật/tắt chia sẻ, xem phiên bản hiện tại và sao chép log nhanh ngay trong **Cài đặt → TetherWiFi**."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "iOS hỗ trợ & Thông tin gói"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Phiên bản mới nhất",
+          "text": "0.4.3"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "iOS hỗ trợ",
+          "text": "iOS 15.0 – 16.x (Rootless)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Jailbreak tương thích",
+          "text": "Dopamine / Palera1n Rootless"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Kiến trúc",
+          "text": "iphoneos-arm64 (Rootless)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Tác giả",
+          "text": "dapo990"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Cách cài đặt & Sử dụng"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "1. Cài đặt gói **TetherWiFi** từ Sileo và Respring thiết bị nếu được yêu cầu.\n2. Trên máy tính **Windows**, cài **Driver Apple USB Ethernet (Win64 WHQL)** hoặc **iTunes 64-bit** từ mục tải bên dưới *(trên macOS/Linux thường đã có sẵn driver)*.\n3. Kết nối iPhone với mạng Wi-Fi, cắm cáp USB vào máy tính và chọn **Tin cậy máy tính này (Trust)** trên iPhone nếu hiện hộp thoại.\n4. Mở **Cài đặt → TetherWiFi** trên iPhone và bật công tắc chia sẻ mạng qua USB.\n5. Chờ vài giây để Windows nhận card mạng **Apple Mobile Device Ethernet** và tự động có Internet (IPv4 + IPv6)."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Phần mềm / Driver phụ trợ cần cài (Windows)"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **Driver Apple USB Ethernet Win64 WHQL (v1.8.5.1 — Khuyên dùng, gọn nhẹ)**: Giải nén file `.zip`, bấm chuột phải vào `install_driver_admin.bat` và chọn **Run as administrator** để cài driver WHQL chính chủ của Apple mà không cần cài trọn bộ iTunes.\n- **Apple iTunes 64-bit / Apple Mobile Device Support (Tùy chọn)**: Dùng khi máy tính chưa có dịch vụ Apple Mobile Device hoặc cần kết nối/đồng bộ iPhone đầy đủ."
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Tải Driver Win64 WHQL (.zip) — Repo",
+          "action": "https://dapo990.github.io/downloads/AppleUSBEthernet-Win64-WHQL.zip"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Tải Driver Win64 WHQL (.zip) — GitHub",
+          "action": "https://github.com/dapo990/tetherwifi-rootless/releases/download/v0.4.3/AppleUSBEthernet-Win64-WHQL.zip"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Tải iTunes 64-bit chính chủ (Apple)",
+          "action": "https://www.apple.com/itunes/download/win64"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Mã nguồn & Phát hành trên GitHub",
+          "action": "https://github.com/dapo990/tetherwifi-rootless"
+        }
       ]
     },
     {
       "class": "DepictionStackView",
       "tabname": "Nhật ký",
       "views": [
-        { "class": "DepictionSubheaderView", "title": "v0.3.0", "useBoldText": true },
-        { "class": "DepictionMarkdownView", "markdown": "- Bổ sung chuyển cấu hình USB Ethernet (`Configuration 4 / MI_02`) cho Windows/Mac và daemon cấp DHCP (`172.20.10.1/28`) + NAT `pfctl` ra Wi-Fi `en0` cho máy không có SIM." },
-        { "class": "DepictionSeparatorView" },
-        { "class": "DepictionSubheaderView", "title": "v0.2.0", "useBoldText": true },
-        { "class": "DepictionMarkdownView", "markdown": "- Bổ sung helper `tetherwifi-ctl`, chuyển log sang `/tmp/tetherwifi.log` và thêm nút **Chép**." }
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v0.4.3",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Tự động dẫn xuất prefix IPv6 Global Unicast `/64` liền kề từ Wi-Fi gốc (`en0`) cho SLAAC RA và PF NAT66, giúp Windows NCSI nhận đúng **IPv6Connectivity: Internet** song song IPv4.\n- Hiển thị dòng phiên bản động (**Thông tin → Phiên bản**) trong **Cài đặt → TetherWiFi**.\n- Bo góc icon chuẩn iOS (22.5%) trong giao diện Cài đặt."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v0.4.2",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Hỗ trợ đầy đủ **Dual-Stack IPv4 + IPv6** qua cáp USB.\n- Bật IPv6 forwarding, tự động cấu hình địa chỉ IPv6 trên `en1`, phát ICMPv6 Router Advertisement (SLAAC + RDNSS Cloudflare/Google) và tự cập nhật luật PF NAT66 theo IPv6 của `en0`."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v0.4.1",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Tạo xung chuyển cạnh `LinkStatus 0 → 1` trên `AppleUSBEthernetDevice` và vòng lặp tự phục hồi mỗi 4 giây giúp kết nối USB tự khôi phục sau khi rút cắm cáp hoặc reset bus."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v0.4.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Tích hợp điều khiển `LinkStatus` cho `AppleUSBEthernetDevice`, phát DHCP OFFER/ACK qua subnet broadcast (`172.20.10.15:68`) và áp dụng luật NAT44 chính qua `pfctl`."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v0.3.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Bổ sung chuyển cấu hình USB Ethernet (`Configuration 4 / MI_02`) cho Windows/macOS, daemon cấp DHCP (`172.20.10.1/28`) + NAT `pfctl` ra Wi-Fi `en0` cho máy không lắp SIM, kèm bộ driver Win64 WHQL."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v0.2.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Bổ sung helper `tetherwifi-ctl`, chuyển log dùng chung sang `/tmp/tetherwifi.log` và thêm nút **Chép** log trong Cài đặt."
+        }
       ]
     }
   ]
