@@ -1,14 +1,14 @@
 Package: com.tetherme.wifiusb
-Version: 0.4.2
+Version: 0.4.3
 Architecture: iphoneos-arm64
 Maintainer: dapo990
 Installed-Size: 572
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/com.tetherme.wifiusb_0.4.2_iphoneos-arm64.deb
-Size: 38406
-MD5sum: c881e860b3bbcb8b6ce81e844a5590f9
-SHA1: f62865ee3fdee5e4c561a1a8c6de674658d2b1cd
-SHA256: 23d07b5829fefe4964a44385b1bfde56aebde619c4d9705ffc4aae91b6f95f7f
+Filename: ./debs/com.tetherme.wifiusb_0.4.3_iphoneos-arm64.deb
+Size: 41764
+MD5sum: abc03139275b9b39616706393d37999c
+SHA1: 8e49732bcfa2e285b5096d2df620181c8fd4be7c
+SHA256: 3120aae6715e45f18e26f6fb831ae39be695995e52368ee7015f8288adce1bb0
 Section: Tweaks
 Description: Chia sẻ mạng Wi-Fi (en0) hoặc VPN qua cáp USB trên iOS 15+ Rootless (Dopamine)
 Author: dapo990
@@ -225,6 +225,24 @@ Size: 56462
 MD5sum: a9d393be81d726d57b3d17335cc39741
 SHA1: 9ce6669b99bf59cbdaf9aa99a514c7058159a301
 SHA256: 94e2457c6b3e7b400c4d3dfd15eedfb5d582aaaf04c603892ac1eedec6160310
+Section: Tweaks
+Description: Safari autoplay, background audio, Admin Lock Mode (kiosk hard-lock for Safari & SpringBoard), system volume CLI (ytm-volume), EN/VI synced language & server controls for YouTube Music Remote (iOS 15+ Rootless)
+Author: dapo990
+Name: YTMRemoteSafari
+Icon: https://dapo990.github.io/icons/com.youtubemusicremote.safari.png
+SileoDepiction: https://dapo990.github.io/depictions/com.youtubemusicremote.safari.json
+
+Package: com.youtubemusicremote.safari
+Version: 1.5.12
+Architecture: iphoneos-arm64
+Maintainer: dapo990
+Installed-Size: 796
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.youtubemusicremote.safari_1.5.12_iphoneos-arm64.deb
+Size: 56430
+MD5sum: 51a2edee2412c5eb645d2ed5dc4ce9de
+SHA1: 634edc47bbdaccaa8d76ac205b43e6fd6b377280
+SHA256: 48e492e587710120019f8d9ee42e13888ac7bf2f349d4381c5b059a0e2b3e190
 Section: Tweaks
 Description: Safari autoplay, background audio, Admin Lock Mode (kiosk hard-lock for Safari & SpringBoard), system volume CLI (ytm-volume), EN/VI synced language & server controls for YouTube Music Remote (iOS 15+ Rootless)
 Author: dapo990
