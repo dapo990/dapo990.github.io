@@ -26,7 +26,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản mới nhất",
-          "text": "1.5.11"
+          "text": "1.5.12"
         },
         {
           "class": "DepictionTableTextView",
@@ -84,6 +84,19 @@
       "class": "DepictionStackView",
       "tabname": "Nhật ký",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.5.12",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Sửa dứt điểm lỗi bấm nút Báo lỗi trên cả /player và /remote không hiện hộp thoại (do bug-report.js gọi sai tên hàm YTM_I18N.applyDom thay vì YTM_I18N.apply).\n- Tối ưu nút + Chọn ảnh (label for + input ẩn chuẩn iOS Safari) để mở trực tiếp bộ chọn ảnh/camera hệ thống mượt mà."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "v1.5.11",
