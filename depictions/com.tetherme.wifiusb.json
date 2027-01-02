@@ -9,9 +9,9 @@
       "tabname": "Chi tiết",
       "views": [
         { "class": "DepictionHeaderView", "title": "TetherWiFi" },
-        { "class": "DepictionMarkdownView", "markdown": "Tiện ích cấu hình chia sẻ kết nối Wi-Fi (`en0`) qua cáp USB ngay trong **Cài đặt → TetherWiFi**, kèm trình xem log chẩn đoán trực tiếp." },
+        { "class": "DepictionMarkdownView", "markdown": "Tiện ích cấu hình chia sẻ kết nối Wi-Fi (`en0`) qua cáp USB ngay trong **Cài đặt → TetherWiFi**, tích hợp helper `tetherwifi-ctl` (hỗ trợ cả máy không lắp SIM) và trình xem/sao chép log trực tiếp." },
         { "class": "DepictionSeparatorView" },
-        { "class": "DepictionTableTextView", "title": "Phiên bản", "text": "0.1.0" },
+        { "class": "DepictionTableTextView", "title": "Phiên bản", "text": "0.2.0" },
         { "class": "DepictionTableTextView", "title": "iOS hỗ trợ", "text": "iOS 15.0 – 16.x (Rootless)" },
         { "class": "DepictionTableTextView", "title": "Kiến trúc", "text": "iphoneos-arm64" },
         { "class": "DepictionTableTextView", "title": "Tác giả", "text": "dapo990" },
@@ -23,6 +23,9 @@
       "class": "DepictionStackView",
       "tabname": "Nhật ký",
       "views": [
+        { "class": "DepictionSubheaderView", "title": "v0.2.0", "useBoldText": true },
+        { "class": "DepictionMarkdownView", "markdown": "- Bổ sung helper `tetherwifi-ctl` kích hoạt dịch vụ chia sẻ USB trực tiếp từ Cài đặt cho máy không có SIM.\n- Chuyển file log sang `/tmp/tetherwifi.log` và thêm nút **Chép** trong trình xem log." },
+        { "class": "DepictionSeparatorView" },
         { "class": "DepictionSubheaderView", "title": "v0.1.0", "useBoldText": true },
         { "class": "DepictionMarkdownView", "markdown": "- Bản phát hành đầu tiên với bảng điều khiển trong Cài đặt và trình xem log trực tiếp." }
       ]
