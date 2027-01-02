@@ -86,6 +86,20 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
+          "title": "v1.5.13",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Căn giữa chính xác các nút đóng/xóa (×) bằng SVG inline trên iOS Safari (modal Báo lỗi, ảnh xem trước, danh sách bài).\n- Cố định thanh topbar trang Remote luôn nằm trên 1 hàng duy nhất khi chuyển ngôn ngữ VI/EN (không còn bị nhảy hàng).",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
           "title": "v1.5.12",
           "useBoldText": true,
           "useBottomMargin": false
