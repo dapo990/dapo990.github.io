@@ -26,7 +26,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản mới nhất",
-          "text": "0.4.4"
+          "text": "0.4.5"
         },
         {
           "class": "DepictionTableTextView",
@@ -78,7 +78,7 @@
         {
           "class": "DepictionTableButtonView",
           "title": "Tải Driver Win64 WHQL (.zip) — GitHub",
-          "action": "https://github.com/dapo990/tetherwifi-rootless/releases/download/v0.4.4/AppleUSBEthernet-Win64-WHQL.zip"
+          "action": "https://github.com/dapo990/tetherwifi-rootless/releases/download/v0.4.5/AppleUSBEthernet-Win64-WHQL.zip"
         },
         {
           "class": "DepictionTableButtonView",
@@ -99,6 +99,18 @@
       "class": "DepictionStackView",
       "tabname": "Nhật ký",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v0.4.5",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Tối ưu CPU & pin daemon: gắn `ICMP6_FILTER` chỉ nhận Router Solicitation (type 133) và chuyển bộ đếm tự phục hồi 4s / RA 15s sang đồng hồ `CLOCK_MONOTONIC`.\n- Bỏ thao tác trùng 2 nhịp khi bấm **Áp dụng** (chuyển sang nền chống đơ UI, để daemon quản lý tập trung USB/PF/DHCP/RA).\n- Gỡ đoạn gọi thừa `MISManager`/`Netrb`, tự phát hiện đổi `ifindex` của `en1`, tôn trọng công tắc **Debug Log** và tự xả PF NAT khi gỡ gói."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "v0.4.4",
