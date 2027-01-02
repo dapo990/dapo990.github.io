@@ -26,7 +26,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản mới nhất",
-          "text": "1.5.1"
+          "text": "1.5.2"
         },
         {
           "class": "DepictionTableTextView",
@@ -84,6 +84,20 @@
       "class": "DepictionStackView",
       "tabname": "Nhật ký",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.5.2",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Ẩn hoàn toàn thanh địa chỉ IP (127.0.0.1) và các thanh công cụ Safari (SFCapsuleCollectionView, SFCapsuleNavigationBar, _SFNavigationBar, _SFToolbar, SFUnifiedBar, BrowserToolbar) khi chế độ Khóa Admin đang bật, tự khôi phục nguyên trạng ngay khi mở khóa.\n- Cố định toàn màn hình giao diện khóa Player (viewport-fit=cover, theme-color #090b11, khóa cuộn html/body) để luôn giữ đúng màn hình khóa sạch đẹp không lộ thanh địa chỉ.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "v1.5.1",
