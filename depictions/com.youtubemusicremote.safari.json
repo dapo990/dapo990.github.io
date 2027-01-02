@@ -26,7 +26,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản mới nhất",
-          "text": "1.5.5"
+          "text": "1.5.6"
         },
         {
           "class": "DepictionTableTextView",
@@ -84,6 +84,20 @@
       "class": "DepictionStackView",
       "tabname": "Nhật ký",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.5.6 — Che kín hoàn toàn thanh URL Safari khi khóa",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Tăng chiều cao lớp che đáy (bottomMask 112pt) và mở rộng lớp che đỉnh (topMask +8pt) trong màn hình khóa để che kín hoàn toàn thanh địa chỉ 127.0.0.1 phía trên nút Mở khóa Player.\n- Điều chỉnh padding trên/dưới của màn hình khóa (/player ?v=1.5.6) để khung Chế độ Khóa và danh sách Tiếp theo (Up Next) không bị che khuất.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "v1.5.5 — Sửa triệt để lỗi trắng màn hình khi mở Safari",
