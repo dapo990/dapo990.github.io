@@ -1,50 +1,14 @@
 Package: com.tetherme.wifiusb
-Version: 0.1.0
-Architecture: iphoneos-arm64
-Maintainer: dapo990
-Installed-Size: 364
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/com.tetherme.wifiusb_0.1.0_iphoneos-arm64.deb
-Size: 21174
-MD5sum: 9d130487361d6a0dff82f02b902df21a
-SHA1: a3143dd665388159e372e4412afa961706b180c6
-SHA256: ade5f1a0bdb7b063482709b844a78824d557b82597335d37eb03f69c572ba65c
-Section: Tweaks
-Description: Chia sẻ mạng Wi-Fi (en0) hoặc VPN qua cáp USB trên iOS 15+ Rootless (Dopamine)
-Author: dapo990
-Name: TetherWiFi
-Icon: https://dapo990.github.io/icons/com.tetherme.wifiusb.png
-SileoDepiction: https://dapo990.github.io/depictions/com.tetherme.wifiusb.json
-
-Package: com.tetherme.wifiusb
-Version: 0.2.0
-Architecture: iphoneos-arm64
-Maintainer: dapo990
-Installed-Size: 536
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/com.tetherme.wifiusb_0.2.0_iphoneos-arm64.deb
-Size: 30890
-MD5sum: d88c8d09d07c2eaa726142860192f080
-SHA1: bad77e7dc633ce5f80b15053c1c4076d59d3920a
-SHA256: 9db69e42daf0b32abc8baac0be6f894eb7c5e5d947f116386b62049b0351733d
-Section: Tweaks
-Description: Chia sẻ mạng Wi-Fi (en0) hoặc VPN qua cáp USB trên iOS 15+ Rootless (Dopamine)
-Author: dapo990
-Name: TetherWiFi
-Icon: https://dapo990.github.io/icons/com.tetherme.wifiusb.png
-SileoDepiction: https://dapo990.github.io/depictions/com.tetherme.wifiusb.json
-
-Package: com.tetherme.wifiusb
-Version: 0.3.0
+Version: 0.4.1
 Architecture: iphoneos-arm64
 Maintainer: dapo990
 Installed-Size: 572
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/com.tetherme.wifiusb_0.3.0_iphoneos-arm64.deb
-Size: 35898
-MD5sum: 9a2d93e315b6e784e649e927dd2adce7
-SHA1: be103738746d7c725bd786f417e5afd160ed3c64
-SHA256: f108728797ced3ba1548356bbcbddad68f5a17c172a8d99cbeb07dc6735a51d8
+Filename: ./debs/com.tetherme.wifiusb_0.4.1_iphoneos-arm64.deb
+Size: 36960
+MD5sum: 99f715467239cebf24d89f43d022469d
+SHA1: dcbedcc0ea96f48dc6bd59120594776d324b4815
+SHA256: 735b0c6c3cfe46ed03cb46c9e2ea9d5a15499bcd0c0aff0027b8f751b7f74138
 Section: Tweaks
 Description: Chia sẻ mạng Wi-Fi (en0) hoặc VPN qua cáp USB trên iOS 15+ Rootless (Dopamine)
 Author: dapo990
