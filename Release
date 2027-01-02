@@ -3,15 +3,15 @@ Label: dapo990
 Suite: stable
 Version: 1.0
 Codename: ios
-Date: Sat, 02 Jan 2027 02:44:27 +0000
+Date: Sat, 02 Jan 2027 02:51:39 +0000
 Architectures: iphoneos-arm64
 Components: main
 Description: Official iOS 15+ Rootless Sileo Repo by dapo990
 MD5Sum:
- e5f821fedc880d93ea9295e4254cfc7f            13314 Packages
- 21b5532aecc59c2b5d7cd140ccff2ab8             2310 Packages.gz
- 2cae39c376c0eee235119f87c5e9061e             2573 Packages.bz2
+ 48deecbdc8b3882d4d2a88d5ee494b3f            14178 Packages
+ 91b2191c9a9f034caaadffdaf2575f84             2412 Packages.gz
+ 05e977945405a3daec875974775bcd69             2692 Packages.bz2
 SHA256:
- c894d252e1e841dd1c642d2c008170a3d906141d4aa4ff8f10b14572cd64aee5            13314 Packages
- 79a57c5a21d72f98788686682a75f9e8c4ad37513c83d505b0b49800ce5b784c             2310 Packages.gz
- bc6e26fa39065f8a52cb2b8e3b0da177560c9e3396957da475c1ab6f8259f34e             2573 Packages.bz2
+ b2d83e3bb43808ce2dd55d4333ddaa6fdc584dc7e202ab28d9878e9171916815            14178 Packages
+ acadd1719d41b4ecf8376d9058f32c333456ef32780dfddfd740af9b56e2cf38             2412 Packages.gz
+ 576103caf1e192061d3461ad59bcebda19c8afc21089e39eb18964057907ccd9             2692 Packages.bz2
