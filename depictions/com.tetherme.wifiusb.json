@@ -26,7 +26,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản mới nhất",
-          "text": "0.4.5"
+          "text": "0.5.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -78,7 +78,7 @@
         {
           "class": "DepictionTableButtonView",
           "title": "Tải Driver Win64 WHQL (.zip) — GitHub",
-          "action": "https://github.com/dapo990/tetherwifi-rootless/releases/download/v0.4.5/AppleUSBEthernet-Win64-WHQL.zip"
+          "action": "https://github.com/dapo990/tetherwifi-rootless/releases/download/v0.5.0/AppleUSBEthernet-Win64-WHQL.zip"
         },
         {
           "class": "DepictionTableButtonView",
@@ -99,6 +99,18 @@
       "class": "DepictionStackView",
       "tabname": "Nhật ký",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v0.5.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Tích hợp hệ thống **Kích hoạt bản quyền Online** (Cloudflare Workers + D1) dùng chữ ký số **ECDSA P-256**, khóa cứng theo mã phần cứng thiết bị.\n- Hỗ trợ **Offline Grace Period 24 giờ** kèm chống tua ngược đồng hồ và tự gia hạn ngầm mỗi 6 giờ khi có mạng.\n- Tăng cường bảo vệ nhị phân (PT_DENY_ATTACH, ẩn symbol) và thêm mục **Bản quyền Online** trong **Cài đặt → TetherWiFi**."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "v0.4.5",
