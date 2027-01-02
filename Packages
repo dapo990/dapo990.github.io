@@ -269,6 +269,24 @@ Icon: https://dapo990.github.io/icons/com.youtubemusicremote.safari.png
 SileoDepiction: https://dapo990.github.io/depictions/com.youtubemusicremote.safari.json
 
 Package: com.youtubemusicremote.safari
+Version: 1.5.14
+Architecture: iphoneos-arm64
+Maintainer: dapo990
+Installed-Size: 796
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.youtubemusicremote.safari_1.5.14_iphoneos-arm64.deb
+Size: 56488
+MD5sum: 5de5b31229eb05e358101c6915ad1042
+SHA1: c7f46c24c9fe62ee868ec5951ce56ea92cbb6fcf
+SHA256: 59a334dcb90dddc9e981ac5aebea970ebcb2781aea6c114da4edba53523d7285
+Section: Tweaks
+Description: Safari autoplay, background audio, Admin Lock Mode (kiosk hard-lock for Safari & SpringBoard), system volume CLI (ytm-volume), EN/VI synced language & server controls for YouTube Music Remote (iOS 15+ Rootless)
+Author: dapo990
+Name: YTMRemoteSafari
+Icon: https://dapo990.github.io/icons/com.youtubemusicremote.safari.png
+SileoDepiction: https://dapo990.github.io/depictions/com.youtubemusicremote.safari.json
+
+Package: com.youtubemusicremote.safari
 Version: 1.5.2
 Architecture: iphoneos-arm64
 Maintainer: dapo990
