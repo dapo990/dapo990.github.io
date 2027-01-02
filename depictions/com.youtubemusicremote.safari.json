@@ -26,7 +26,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản mới nhất",
-          "text": "1.5.10"
+          "text": "1.5.11"
         },
         {
           "class": "DepictionTableTextView",
@@ -84,6 +84,19 @@
       "class": "DepictionStackView",
       "tabname": "Nhật ký",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.5.11",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Giữ nguyên Chế độ Khóa trên iPhone Player khi máy Remote tắt màn hình hoặc chuyển sang ứng dụng khác (bỏ tự mở khóa sau 10 giây khi mất socket Remote; chỉ tự mở khóa khi bấm Đăng xuất, tắt khóa trên Remote hoặc mở trực tiếp bằng Vân tay/Face ID/Mật khẩu Admin trên iPhone).\n- Tự động kết nối lại Socket.IO tức thì trên /remote ngay khi mở lại màn hình hoặc quay lại tab trình duyệt (visibilitychange / pageshow / online)."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "v1.5.10",
