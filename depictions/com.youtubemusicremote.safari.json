@@ -26,7 +26,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản mới nhất",
-          "text": "1.5.2"
+          "text": "1.5.3"
         },
         {
           "class": "DepictionTableTextView",
@@ -84,6 +84,20 @@
       "class": "DepictionStackView",
       "tabname": "Nhật ký",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.5.3",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Đưa khung Chế độ Khóa & Đang phát lên phía trên màn hình khóa Player.\n- Bổ sung khung Tiếp theo (Up Next) ngay bên dưới để xem danh sách bài sắp phát trong lúc khóa, tự căn gọn không đè nút Mở khóa Player.\n- Phủ nền tối #090b11 đồng nhất tràn viền che kín toàn bộ phần của Safari (gồm cả viền trên và dải nền dưới nút Mở khóa), tự khôi phục nguyên trạng khi mở khóa.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "v1.5.2",
