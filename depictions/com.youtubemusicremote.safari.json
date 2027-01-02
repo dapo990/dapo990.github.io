@@ -86,6 +86,19 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
+          "title": "v1.4.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **Chế độ khóa từ Admin (Kiosk Lock):** Bật/tắt trực tiếp trên Remote, đồng bộ tức thì qua Socket.IO & Darwin notification.\n- **Khóa cứng Safari & SpringBoard:** Khi bật khóa, Safari chặn toàn bộ cảm ứng/thao tác và chặn thoát/tắt ứng dụng (Home/App Switcher).\n- **Banner & Phát nhạc liên tục:** Hiển thị banner \"Đang khóa từ Admin — Bạn chỉ có thể nghe nhạc\", chặn tạm dừng và tự động lặp/phát lại để nhạc luôn phát."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
           "title": "v1.3.4",
           "useBoldText": true,
           "useBottomMargin": false
