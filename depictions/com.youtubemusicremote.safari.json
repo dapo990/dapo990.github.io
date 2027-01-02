@@ -26,7 +26,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản mới nhất",
-          "text": "1.4.4"
+          "text": "1.5.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -84,6 +84,20 @@
       "class": "DepictionStackView",
       "tabname": "Nhật ký",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.5.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Hỗ trợ dự phòng bằng Mật mã máy iPhone (LAPolicyDeviceOwnerAuthentication) khi mở khóa trực tiếp trên Safari Player nếu Touch ID / Face ID thất bại hoặc không khả dụng (kể cả khi đã tắt mở khóa bằng mật khẩu Admin).\n- Đồng bộ đọc đúng khóa cổng server (port) từ Cài đặt iPhone cho nút Mở khóa Player.\n- Cập nhật chuẩn mục Phiên bản mới nhất trên Sileo và bổ sung trường Date trong Release để Sileo làm mới chỉ mục gói chính xác.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "v1.5.0",

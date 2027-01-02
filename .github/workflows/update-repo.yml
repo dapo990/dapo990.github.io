@@ -65,6 +65,7 @@ jobs:
           Suite: stable
           Version: 1.0
           Codename: ios
+          Date: $(date -Ru)
           Architectures: iphoneos-arm64
           Components: main
           Description: Official iOS 15+ Rootless Sileo Repo by dapo990
