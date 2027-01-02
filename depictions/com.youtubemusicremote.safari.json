@@ -26,7 +26,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản mới nhất",
-          "text": "1.4.1"
+          "text": "1.4.2"
         },
         {
           "class": "DepictionTableTextView",
@@ -84,6 +84,19 @@
       "class": "DepictionStackView",
       "tabname": "Nhật ký",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.4.2",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **Tự động mở khóa khi Player chưa kết nối**: server tự reset trạng thái khóa về mở khi khởi động, khi `/player` ngắt kết nối hoặc khi `/api/status` phát hiện chưa có Player — loại bỏ hoàn toàn nguy cơ deadlock (Player bị khóa còn Remote không thể mở).\n- **Hiệu ứng sóng nhạc Now Playing khi đang khóa**: bổ sung dải waveform 16 thanh chuyển động mượt và sửa hiệu ứng EQ trên ảnh bìa trong màn hình khóa `/player` (`?v=1.4.2`)."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "v1.4.1",
