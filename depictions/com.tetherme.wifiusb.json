@@ -26,7 +26,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản mới nhất",
-          "text": "0.4.3"
+          "text": "0.4.4"
         },
         {
           "class": "DepictionTableTextView",
@@ -78,7 +78,7 @@
         {
           "class": "DepictionTableButtonView",
           "title": "Tải Driver Win64 WHQL (.zip) — GitHub",
-          "action": "https://github.com/dapo990/tetherwifi-rootless/releases/download/v0.4.3/AppleUSBEthernet-Win64-WHQL.zip"
+          "action": "https://github.com/dapo990/tetherwifi-rootless/releases/download/v0.4.4/AppleUSBEthernet-Win64-WHQL.zip"
         },
         {
           "class": "DepictionTableButtonView",
@@ -99,6 +99,18 @@
       "class": "DepictionStackView",
       "tabname": "Nhật ký",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v0.4.4",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Vá lỗi gia hạn DHCP chuẩn RFC 2131: trả lời **unicast `DHCPACK`** khi Windows gia hạn (`ciaddr != 0`), gửi **`DHCPNAK`** nếu client yêu cầu IP cũ/sai subnet để tự nhận lại `172.20.10.2` ngay lập tức, hỗ trợ `DHCPINFORM` và tăng thời gian lease lên **24 giờ (`86400s`)**."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "v0.4.3",
