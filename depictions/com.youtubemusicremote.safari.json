@@ -86,6 +86,20 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
+          "title": "v1.5.14",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Cho ph?p **nh?n gi? (~260ms) v? k?o th? ch?n** ?? s?p x?p l?i th? t? b?i h?t trong **Danh s?ch ch? (Ti?p theo)** tr?n `/remote` (h? tr? c? c?m ?ng iOS Safari l?n chu?t m?y t?nh, t? h?y gi? khi cu?n trang b?nh th??ng ?? kh?ng v??ng thao t?c cu?n).\n- ??ng b? th? t? h?ng ch? t?c th? v?i `/player` (k? c? khung Ti?p theo khi kh?a) m? kh?ng l?m gi?n ?o?n b?i ?ang ph?t, ??ng th?i l?u b?n v?ng v?o `data/playlist.json` tr?n c? `server.py` v? `server.js`.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
           "title": "v1.5.13",
           "useBoldText": true,
           "useBottomMargin": false
