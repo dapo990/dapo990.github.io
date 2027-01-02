@@ -26,7 +26,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản mới nhất",
-          "text": "1.5.8"
+          "text": "1.5.9"
         },
         {
           "class": "DepictionTableTextView",
@@ -84,6 +84,16 @@
       "class": "DepictionStackView",
       "tabname": "Nhật ký",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.5.9",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Đồng bộ số lượng bài “Tiếp theo” (0–10 bài trong Cài đặt) cho cả giao diện Player thường và chế độ khóa.\n- Thiết kế lại mỗi bài trong khung Tiếp theo thành box ngang nhỏ gọn 1 dòng (chỉ số thứ tự + tên bài hát tràn chiều ngang), bỏ cột tên kênh để tránh bị che tên bài."
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "v1.5.8 — Sửa lỗi che dòng cuối khi chọn 10 bài & thêm nút Báo lỗi về Repo",
