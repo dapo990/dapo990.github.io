@@ -26,7 +26,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản mới nhất",
-          "text": "1.5.7"
+          "text": "1.5.8"
         },
         {
           "class": "DepictionTableTextView",
@@ -84,6 +84,20 @@
       "class": "DepictionStackView",
       "tabname": "Nhật ký",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.5.8 — Sửa lỗi che dòng cuối khi chọn 10 bài & thêm nút Báo lỗi về Repo",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Sửa dứt điểm lỗi che viền/dòng cuối trong khung Tiếp theo khi chọn 7–10 bài trên Safari iPhone: tính khoảng trống khả dụng theo tọa độ thực của card và chiều cao màn hình vật lý (safeMaxY = screenH - 188) để tất cả các dòng và viền đáy luôn nằm gọn phía trên bottomMask.\n- Thêm nút Báo lỗi (Report Bug) trên thanh trên cùng của cả /remote và /player: cho phép gửi mô tả lỗi + đính kèm tối đa 3 ảnh chụp màn hình (tự nén ảnh) và tự động tạo GitHub Issue kèm ảnh trên repo dapo990/ytm-remote-safari-tweak (?v=1.5.8).",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "v1.5.7 — Che kín 100% dải trắng Safari & tùy chỉnh số bài Tiếp theo khi khóa",
