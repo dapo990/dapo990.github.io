@@ -86,6 +86,20 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
+          "title": "v1.5.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Cho phép bấm nút Home / Touch ID và vuốt mở khóa từ Màn hình khóa (hoặc khi tắt màn hình) để vào lại Safari, trong khi vẫn khóa bảng điều khiển nhạc Màn hình khóa.\n- Thêm nút Mở khóa Player trực tiếp trên iPhone bằng Touch ID / Face ID hoặc Mật khẩu Admin (tùy chỉnh bật/tắt trong Cài đặt -> YTMRemoteSafari).\n- Tự động mở khóa iPhone Player khi Remote đăng xuất hoặc mất kết nối (sau 10 giây) để tránh bị kẹt khóa.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
           "title": "v1.4.4",
           "useBoldText": true,
           "useBottomMargin": false
